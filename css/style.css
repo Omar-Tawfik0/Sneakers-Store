@@ -1,0 +1,1096 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F2EFEB;
+}
+/* ============Header============= */
+.header{
+    width: 100%;
+    height: 60px;
+    background-color: #08182B;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+.header img{
+    margin-left: 150px;
+    border-radius: 20px;
+    float: left;
+}
+.header-item{
+    float: right;
+    margin-right: 400px;
+}
+.header-item  li{
+    list-style: none;
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 25px;
+    position: relative;
+}
+.header-item  li  a{
+    color: #F5F1EA;
+    text-decoration: none;
+    position: relative;
+}
+.logo {
+    float: left;
+    margin-left: 150px;
+    margin-top: 18px;
+}
+
+.logo a {
+    color: #F5F1EA;
+    font-size: 23px;
+}
+
+.logo a:hover{
+    color: #2878E8;
+}
+.search {
+    float: left;
+    margin-left: 25px;
+    margin-top: 15px;
+    width: 180px;
+    height: 30px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.search input {
+    width: 140px;
+    height: 30px;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+    border-radius: 20px;
+}
+
+.search i {
+    color: #2878E8;
+    font-size: 14px;
+}
+.login{
+    float: right;
+    padding: 13px 23px;
+    border: none;
+    border-radius: 5px;
+    margin-right: -900px;
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #F5F1EA;
+    background-color: #2878E8;
+    cursor: pointer;
+}
+.login:hover{
+    opacity: 0.6;
+}
+.header-item  li  a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #2878E8;
+    bottom: -7px;
+    left: 0;
+    transition: 0.3s;
+}
+.header-item  li  a:hover::after{
+    width: 100%;
+}
+.header-item  li  a.activee::after{
+    width: 100%;
+}
+.elementsOfBlog{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding-top: 10px;
+    width: 180px;
+    z-index: 10;
+}
+.Blog:hover .elementsOfBlog{
+    display: block;
+}
+.elements_b{
+    list-style: none;
+    background-color: white;
+    border-radius: 10px;
+    height: 176px;
+}
+.elements_b li{
+    display: block;
+}
+.elements_b li a{
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: black;
+}
+.elements_b li a:hover{
+    background-color: #eee;
+    border-radius: 10px;
+}
+/* =============Main================== */
+.main{
+    position: relative;
+    margin-top: 60px;
+    background-image: url(../images/Neon\ Blue\ Sneaker\ Store\ Interior.png);
+    text-align: center;
+    width: 100%;
+    background-size: cover;
+    height: 940px;
+}
+.main_overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+.info_main{
+    width: 60%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-transform: capitalize;
+}
+.info_main h2{
+    font-size: 70px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    word-spacing: -5px;
+    color:white;
+}
+.info_main span{
+    color: #2878E8;
+}
+.info_main p{
+    color: rgb(181, 179, 179);
+    letter-spacing: 2px;
+    margin: 12px 0px;
+    text-transform: none;
+}
+.info_main .btn{
+    padding: 15px 23px;
+    border-radius: 7px;
+    border: none;
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #F2EFEB;
+}
+.info_main .btn_2{
+    color: #F2EFEB;
+    background-color: #2878E8;
+    margin-left: 10px;
+}
+.info_main .btn:hover{
+    opacity: 0.6;
+}
+ 
+/* =============welcome============= */
+.wel{
+    width: 80%;
+    margin: auto;
+    overflow: auto;
+    margin-top: 100px;
+}
+.welcome h2{
+    font-size: 50px;
+    text-align: center;
+}
+.welcome p{
+    background-color: #2878E8;
+    width: 200px;
+    height: 4px;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+.items_wel{
+    float: left;
+    text-align: center;
+    width: 300px;
+    height: 250px;
+    margin-top: 80px;
+    border: 1px solid #0254a0;
+    border-radius: 13px;
+    margin-left: 8%;
+    padding: 5px;
+    position: relative;
+}
+.icons_items_wel{
+    color: #2878E8;
+    margin-top: 20px;
+    font-size: 30px;
+}
+.items_wel h3{
+    margin-top: 20px;
+    font-size: 25px;
+}
+.items_wel p{
+    color: rgb(113, 107, 107);
+    letter-spacing: 1.5px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+.readM{
+    margin-top: 40px;
+    text-decoration: none;
+    color: #2878E8;
+    font-weight: bold;
+    font-size: 17px;
+    cursor: pointer;
+}
+.items_wel::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: #0254a0;
+    opacity: 0.3;
+}
+.items_wel:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: .5s;
+}
+.items_wel:hover h3{
+    color: rgb(106, 106, 106);
+}
+.items_wel:hover p{
+    color: black;
+}
+.items_wel:hover .icons_items_wel{
+    color: rgb(84, 83, 83);
+}
+/* ============FEAUTER================= */
+.featurs {
+    width: 100%;
+    min-height: 850px;
+    margin-top: 100px;
+    padding: 50px 0;
+    background-color: #E8EDF2;
+}
+.title_feat h2 {
+    font-size: 50px;
+    text-align: center;
+    color: #0f2a44;
+}
+.title_feat p {
+    background-color: #2878E8;
+    width: 200px;
+    height: 4px;
+    margin: 20px auto 60px;
+    border-radius: 5px;
+}
+.parent1_feat {
+    height: 400px;
+    margin: 100px auto 0;
+    width: 80%;
+    overflow: auto;
+}
+.parent2_feat {
+    height: 400px;
+    margin: 60px auto 0;
+    width: 80%;
+    overflow: auto;
+}
+.items_feat {
+    overflow: hidden;
+    width: 300px;
+    height: 300px;
+    margin-left: 70px;
+    border-radius: 7px;
+    padding: 10px;
+    position: relative;
+    float: left;
+}
+.f1 {
+    background-image: url(../images/adidas_superstar.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.f2 {
+    background-image: url(../images/adidas_4.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.f3 {
+    background-image: url(../images/air_max.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.f4 {
+    background-image: url(../images/air-jorden_2.jfif);
+    background-size: cover;
+    background-position: center;
+}
+.f5 {
+    background-image: url(../images/adidas_2.jfif);
+    background-size: cover;
+    background-position: center;
+}
+.f6 {
+    background-image: url(../images/air_maxf.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.items_feat::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(15, 42, 68, 0.75);
+    opacity: 0;
+    transition: 0.4s;
+}
+.content_items_feat {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+    z-index: 2;
+}
+.content_items_feat h3 {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: normal;
+    color: #aeaeae;
+}
+.content_items_feat h4 {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+}
+.content_items_feat i {
+    margin-top: 25px;
+    margin-left: 10px;
+    font-size: 22px;
+    color: white;
+    background-color: #2878E8;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.content_items_feat i:hover {
+    background-color: white;
+    color: #2878E8;
+}
+.items_feat:hover::before {
+    opacity: 1;
+}
+.items_feat:hover .content_items_feat {
+    opacity: 1;
+    visibility: visible;
+}
+/* ============OFFER============= */
+
+.offer {
+    width: 100%;
+    min-height: 850px;
+    margin-top: 100px;
+    padding: 50px 0;
+}
+
+.title_offer h2 {
+    font-size: 50px;
+    text-align: center;
+    color: #0f2a44;
+}
+.title_offer p {
+    background-color: #2878E8;
+    width: 200px;
+    height: 4px;
+    margin: 20px auto 60px;
+    border-radius: 5px;
+}
+.parent1_offer {
+    height: 250px;
+    margin: 50px auto 0;
+    width: 85%;
+    overflow: auto;
+}
+.parent2_offer {
+    height: 250px;
+    margin: 30px auto 0;
+    width: 85%;
+    overflow: auto;
+}
+.items_offer {
+    overflow: hidden;
+    width: 30%;
+    height: 190px;
+    margin-left: 3%;
+    border-radius: 10px;
+    padding: 25px 20px;
+    position: relative;
+    float: left;
+    border: 1px solid #2878E8;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: #F8FAFC;
+}
+.items_offer::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background-color: #0f2a44;
+    transition: 0.5s;
+    z-index: 0;
+}
+.items_offer:hover::after {
+    width: 100%;
+    height: 100%;
+}
+.items_offer a,
+.items_offer h3,
+.items_offer span {
+    position: relative;
+    z-index: 1;
+}
+.items_offer i {
+    color: #2878E8;
+    font-size: 30px;
+    margin-bottom: 15px;
+    transition: 0.4s;
+}
+.items_offer h3 {
+    font-size: 20px;
+    color: #0f2a44;
+    margin-bottom: 15px;
+    transition: 0.4s;
+}
+.items_offer span {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.5;
+    transition: 0.4s;
+}
+.items_offer:hover i {
+    color: white;
+}
+.items_offer:hover h3 {
+    color: #2878E8;
+}
+.items_offer:hover span {
+    color: #E8EDF2;
+}
+
+/* ===========WHY CHOSE US=========== */
+
+.why {
+    width: 100%;
+    height: 650px;
+    margin-top: 100px;
+    padding: 50px 0;
+}
+.parent_why {
+    width: 85%;
+    height: 550px;
+    margin: auto;
+    overflow: auto;
+}
+.content_why {
+    width: 50%;
+    height: 500px;
+    float: left;
+    padding-top: 30px;
+}
+.content_why h2 {
+    font-size: 45px;
+    color: #0f2a44;
+}
+.content_why p {
+    background-color: #2878E8;
+    width: 150px;
+    height: 4px;
+    margin-top: 20px;
+    border-radius: 5px;
+    margin-bottom: 35px;
+}
+.items_why {
+    margin-top: 20px;
+}
+.items_why i {
+    color: #2878E8;
+    font-size: 22px;
+    margin-right: 12px;
+}
+.items_why span {
+    color: #0f2a44;
+    font-size: 18px;
+}
+.image_why {
+    width: 45%;
+    height: 500px;
+    float: left;
+    margin-left: 5%;
+}
+.image_why img {
+    width: 90%;
+    height: 80%;
+    margin-top: 30px;
+    border-radius: 50px;
+}
+.circles_why {
+    text-align: center;
+    margin-top: 15px;
+}
+.circles_why span {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-color: #bdbdbd;
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+}
+.circles_why .active {
+    background-color: #2878E8;
+}
+.circles_why span:hover {
+    background-color: #2878E8;
+}
+
+/* ========statistics=========== */
+
+
+.statistics {
+    width: 100%;
+    height: 350px;
+    background-image: url('../images/backG.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin-top: 200px;
+}
+.overlay_statistics {
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+}
+.parent_statistics {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+    overflow: auto;
+}
+.item_statistics {
+    width: 25%;
+    height: 100%;
+    float: left;
+    text-align: center;
+    padding-top: 105px;
+    box-sizing: border-box;
+}
+.item_statistics i {
+    font-size: 35px;
+    color: #2878E8;
+}
+.item_statistics h2 {
+    font-size: 30px;
+    color: white;
+    margin: 15px 0 10px;
+}
+.item_statistics p {
+    font-size: 17px;
+    color: white;
+}
+
+/* =========== price============= */
+
+
+.pricing {
+    width: 100%;
+    height: 700px;
+    padding-top: 200px;
+    background-color: #f2efeb;
+}
+.title_pricing h2 {
+    font-size: 40px;
+    text-align: center;
+    color: #0f2a44;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.title_pricing p {
+    background-color: #2878E8;
+    width: 100px;
+    height: 4px;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+.parent_pricing {
+    width: 85%;
+    height: 500px;
+    margin: 70px auto 0;
+    overflow: auto;
+}
+.pricing_item {
+    width: 30%;
+    height: 400px;
+    border: 1px solid #2878E8;
+    border-radius: 10px;
+    float: left;
+    margin-left: 2.5%;
+    text-align: center;
+    padding-top: 30px;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+    background-color: white;
+}
+.pricing_item h3 {
+    font-size: 22px;
+    color: #0f2a44;
+    transition: 0.5s;
+}
+.price {
+    width: 110px;
+    height: 110px;
+    border: 2px solid #2878E8;
+    border-radius: 50%;
+    margin: 25px auto;
+    padding-top: 20px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+    transition: 0.5s;
+}
+.price h2 {
+    font-size: 30px;
+    margin: 0;
+    color: #0f2a44;
+    transition: 0.5s;
+}
+.price span {
+    font-size: 12px;
+    color: #555;
+    transition: 0.5s;
+}
+.pricing_item p {
+    font-size: 16px;
+    margin: 18px 0;
+    color: #555;
+    position: relative;
+    z-index: 1;
+    transition: 0.5s;
+}
+.pricing_item::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: #0f2a44;
+    opacity: 0.10;
+    transition: 0.5s;
+    z-index: 0;
+}
+.pricing_item:hover::after {
+    height: 100%;
+}
+.pricing_item:hover h3 {
+    color: #2878E8;
+}
+.pricing_item:hover .price {
+    border-color: #0f2a44;
+}
+.pricing_item:hover .price h2 {
+    color: #2878E8;
+}
+.pricing_item:hover .price span {
+    color: #0f2a44;
+}
+.pricing_item:hover p {
+    color: #0f2a44;
+}
+.pricing_item button {
+    width: 140px;
+    height: 35px;
+    border: 1px solid #2878E8;
+    background-color: #2878E8;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    position: relative;
+    z-index: 1;
+    transition: 0.3s;
+}
+.pricing_item button:hover {
+    background-color: #0f2a44;
+    border-color: #0f2a44;
+}
+
+
+/* ===============social_team============== */
+
+
+.social_team {
+    width: 100%;
+    height: 450px;
+    margin-top: 250px;
+    background-image: url('../images/Cinematic\ Blue\ Sneaker\ Advertisment.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.parent_social_team {
+    width: 85%;
+    margin: auto;
+    overflow: auto;
+}
+.content_social_team {
+    width: 45%;
+    height: 400px;
+    float: left;
+    margin: 100px 2.5% 0 2.5%;
+    overflow: auto;
+}
+.img_social_team {
+    width: 120px;
+    height: 120px;
+    margin: 50px 0 20px 20px;
+    float: left;
+}
+.img_social_team img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.info_social_team {
+    margin-top: 55px;
+    padding-left: 155px;
+}
+.info_social_team h2 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 10px;
+}
+.info_social_team h3 {
+    font-size: 19px;
+    color: #2878E8;
+    margin-bottom: 15px;
+}
+.info_social_team p {
+    font-size: 16px;
+    color: white;
+    line-height: 1.6;
+}
+
+/* =============our team=========== */
+
+
+.team {
+    margin-top: 200px;
+    width: 100%;
+    height: 600px;
+}
+.parent_team {
+    width: 80%;
+    overflow: auto;
+    margin: auto;
+    margin-top: 100px;
+    position: relative;
+}
+.title_team h2 {
+    font-size: 50px;
+    text-align: center;
+    color: #0f2a44;
+}
+.title_team p {
+    background-color: #2878E8;
+    width: 100px;
+    height: 4px;
+    margin: 20px auto 60px;
+    border-radius: 5px;
+}
+.items_team {
+    float: left;
+    width: 30%;
+    height: 400px;
+    margin-left: 3%;
+    /* border: 1px solid #2878E8; */
+    border-radius: 10px;
+    padding: 24px 14px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background-color: white;
+}
+.items_team::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: #0f2a44;
+    opacity: 0.12;
+    transition: 0.5s;
+}
+.items_team:hover::after {
+    height: 100%;
+}
+.img_team {
+    margin: auto;
+    width: 80%;
+    height: 250px;
+    position: relative;
+}
+.img_team img {
+    width: 100%;
+    height: 100%;
+}
+.icon_team {
+    position: absolute;
+    font-size: 30px;
+    color: #2878E8;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    visibility: hidden;
+    z-index: 2;
+}
+.items_team:hover .icon_team {
+    visibility: visible;
+}
+.icon_team a {
+    display: block;
+    width: 40px;
+    height: 40px;
+    background-color: #2878E8;
+    margin-left: auto;
+    color: white;
+}
+.icon_team i {
+    line-height: 40px;
+}
+.content_team {
+    position: relative;
+    z-index: 2;
+}
+.content_team h3 {
+    color: #0f2a44;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 15px 0;
+    transition: 0.5s;
+}
+.content_team span {
+    color: #777;
+    font-size: 16px;
+    transition: 0.5s;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.items_team:hover .content_team h3 {
+    color: #2878E8;
+}
+.items_team:hover .content_team span {
+    color: #0f2a44;
+}
+
+/* ==============news================= */
+
+
+.news {
+    width: 100%;
+    height: 750px;
+    padding-top: 60px;
+    background-color: #f2efeb;
+    margin-top: 150px;
+}
+
+.title_news h2 {
+    font-size: 40px;
+    text-align: center;
+    color: #0f2a44;
+}
+
+.title_news p {
+    background-color: #2878E8;
+    width: 150px;
+    height: 4px;
+    margin: 15px auto 60px;
+    border-radius: 5px;
+}
+
+.parent_news {
+    width: 80%;
+    height: 500px;
+    margin: auto;
+    overflow: auto;
+}
+
+.items_news {
+    float: left;
+    width: 30%;
+    height: 450px;
+    margin-left: 2.5%;
+    background-color: white;
+    border: 1px solid #2878E8;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.img_news {
+    width: 85%;
+    height: 220px;
+    margin: 20px auto 10px;
+}
+
+.img_news img {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.icon_news {
+    margin: 15px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.icon_news span {
+    color: #2878E8;
+    font-size: 14px;
+    margin: 0 5px;
+}
+
+.icon_news i {
+    color: #2878E8;
+    font-size: 15px;
+}
+
+.content_news {
+    padding: 0 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.content_news h3 {
+    font-size: 21px;
+    color: #0f2a44;
+    margin: 15px 0;
+    transition: 0.5s;
+}
+
+.content_news p {
+    font-size: 15px;
+    color: #777;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    transition: 0.5s;
+}
+
+.content_news a {
+    color: #2878E8;
+    text-decoration: none;
+    font-size: 16px;
+}
+.items_news::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: #0f2a44;
+    opacity: 0.12;
+    transition: 0.5s;
+    z-index: 0;
+}
+.items_news:hover::after {
+    height: 100%;
+}
+.items_news:hover .content_news h3 {
+    color: #2878E8;
+}
+.items_news:hover .content_news p {
+    color: #0f2a44;
+}
+.items_news:hover .content_news a {
+    color: #0f2a44;
+}
+
+/* =============footer============ */
+
+
+.footer {
+    width: 100%;
+    height: 300px;
+    background-color: #0f2a44;
+    padding-top: 30px;
+    box-sizing: border-box;
+    margin-top: 150px;
+}
+.content_footer {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.img_footer img {
+    width: 150px;
+    height: 60px;
+    border-radius: 5px;
+}
+
+.icon_footer {
+    margin: 25px 0;
+}
+.icon_footer a {
+    display: inline-block;
+    width: 45px;
+    height: 45px;
+    background-color: #2878E8;
+    color: white;
+    border-radius: 50%;
+    margin: 0 4px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.icon_footer i {
+    line-height: 45px;
+}
+
+.icon_footer a:hover {
+    background-color: white;
+    color: #2878E8;
+}
+.content_footer p {
+    color: #ccc;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+
