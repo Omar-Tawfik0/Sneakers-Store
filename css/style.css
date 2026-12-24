@@ -140,7 +140,7 @@ body{
 .main{
     position: relative;
     margin-top: 60px;
-    background-image: url(../images/Neon\ Blue\ Sneaker\ Store\ Interior.png);
+    background-image: url(../images/hero.png);
     text-align: center;
     width: 100%;
     background-size: cover;
@@ -260,6 +260,8 @@ body{
     left: 0;
     background-color: #0254a0;
     opacity: 0.3;
+    pointer-events: none;
+
 }
 .items_wel:hover::after{
     width: 100%;
@@ -276,6 +278,7 @@ body{
     color: rgb(84, 83, 83);
 }
 /* ============FEAUTER================= */
+
 .featurs {
     width: 100%;
     min-height: 850px;
@@ -312,38 +315,40 @@ body{
     width: 300px;
     height: 300px;
     margin-left: 70px;
-    border-radius: 7px;
+    border-radius: 10px;
     padding: 10px;
     position: relative;
     float: left;
+    box-shadow: 0 5px 15px rgba(15, 42, 68, 0.12);
+    transition: 0.4s;
 }
 .f1 {
-    background-image: url(../images/adidas_superstar.jpeg);
+    background-image: url(../images/1.png);
     background-size: cover;
     background-position: center;
 }
 .f2 {
-    background-image: url(../images/adidas_4.jpeg);
+    background-image: url(../images/2.png);
     background-size: cover;
     background-position: center;
 }
 .f3 {
-    background-image: url(../images/air_max.jpeg);
+    background-image: url(../images/3.png);
     background-size: cover;
     background-position: center;
 }
 .f4 {
-    background-image: url(../images/air-jorden_2.jfif);
+    background-image: url(../images/4.png);
     background-size: cover;
     background-position: center;
 }
 .f5 {
-    background-image: url(../images/adidas_2.jfif);
+    background-image: url(../images/6.png);
     background-size: cover;
     background-position: center;
 }
 .f6 {
-    background-image: url(../images/air_maxf.jpeg);
+    background-image: url(../images/9.png);
     background-size: cover;
     background-position: center;
 }
@@ -354,7 +359,7 @@ body{
     right: 0;
     bottom: 0;
     left: 0;
-    background-color: rgba(15, 42, 68, 0.75);
+    background-color: rgba(8, 24, 43, 0.88);
     opacity: 0;
     transition: 0.4s;
 }
@@ -363,7 +368,7 @@ body{
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 100%;
+    width: 90%;
     text-align: center;
     opacity: 0;
     visibility: hidden;
@@ -374,7 +379,8 @@ body{
     margin-top: 10px;
     font-size: 16px;
     font-weight: normal;
-    color: #aeaeae;
+    color: #B8C7D9;
+    letter-spacing: 1px;
 }
 .content_items_feat h4 {
     margin-top: 15px;
@@ -382,10 +388,26 @@ body{
     font-weight: bold;
     color: white;
 }
+.content_items_feat p {
+    color: #E8EDF2;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+.content_items_feat span {
+    display: block;
+    color: #62A1FF;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+.content_items_feat a {
+    text-decoration: none;
+}
 .content_items_feat i {
-    margin-top: 25px;
+    margin-top: 20px;
     margin-left: 10px;
-    font-size: 22px;
+    font-size: 20px;
     color: white;
     background-color: #2878E8;
     padding: 12px;
@@ -404,6 +426,10 @@ body{
     opacity: 1;
     visibility: visible;
 }
+.items_feat:hover {
+    box-shadow: 0 10px 25px rgba(15, 42, 68, 0.25);
+}
+
 /* ============OFFER============= */
 
 .offer {
