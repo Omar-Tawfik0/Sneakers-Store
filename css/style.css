@@ -918,6 +918,10 @@ body{
     border-radius: 10px;
     margin-top: 2px;
 }
+.icon_team a:hover{
+    opacity: 0.6;
+}
+ic
 .icon_team i {
     line-height: 40px;
 }
